@@ -1,0 +1,4 @@
+Includes:
+- Regular
+- Bold
+- Black
